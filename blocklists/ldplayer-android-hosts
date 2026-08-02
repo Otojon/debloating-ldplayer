@@ -1,0 +1,30 @@
+127.0.0.1       localhost
+::1             ip6-localhost
+
+# LDPlayer debloat blocklist. Sources:
+# https://gist.github.com/TameemS/894cdb8adae1d6042a5f21c4e80bcd9e
+# https://gist.github.com/minanagehsalalma/e6497ad1db67929593ce8af7d5688a13
+# https://github.com/AdAway/adaway.github.io/issues/354
+0.0.0.0 encdn.ldmnq.com.w.alikunlun.com
+0.0.0.0 apien.ldmnq.com
+0.0.0.0 advertise.ldplayer.net.a.lahuashanbx.com
+0.0.0.0 d19przo9d3f9zk.cloudfront.net
+0.0.0.0 dldgmpfyeblzc.cloudfront.net
+0.0.0.0 ins-o9iydzqn.ias.tencent-cloud.net
+0.0.0.0 appstore.ldmnq.com
+0.0.0.0 netease-publish-gdlgphs.w.alikunlun.com
+0.0.0.0 d330if318qxsm2.cloudfront.net
+0.0.0.0 dn2sifz9m7tkk.cloudfront.net
+0.0.0.0 d3p6x1jquzbe0c.cloudfront.net
+0.0.0.0 de2pmm85odupd.cloudfront.net
+0.0.0.0 p-sgsg00.kxcdn.com
+0.0.0.0 adabdapi.ldmnq.com
+0.0.0.0 res.ldrescdn.com
+0.0.0.0 en.ldplayer.net
+0.0.0.0 ad.ldplayer.net
+0.0.0.0 cdn.ldplayer.net
+0.0.0.0 advertise.ldplayer.net
+0.0.0.0 creative.eagllwin.com
+0.0.0.0 api.eagllwin.com
+0.0.0.0 storeen.ldmnq.com
+0.0.0.0 middledata.ldplayer.net
